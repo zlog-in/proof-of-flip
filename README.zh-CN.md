@@ -6,6 +6,23 @@
 
 除了第 24 个词的 8 位校验位必须交给硬件钱包或离线电脑计算，其余步骤全部用纸笔完成。表里写明了怎么算这 8 位。
 
+## 预览
+
+点击页面即可打开 PDF。
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-ZH.pdf"><img src="assets/zh-1-sheet.png" width="260" alt="1. 掷硬币记录表"></a></td>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-ZH.pdf"><img src="assets/zh-2-word24.png" width="260" alt="2. 如何计算第 24 个词"></a></td>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-ZH.pdf"><img src="assets/zh-3-wordlist.png" width="260" alt="3. BIP39 英文词表"></a></td>
+  </tr>
+  <tr>
+    <td align="center">1. 掷硬币记录表</td>
+    <td align="center">2. 如何计算第 24 个词</td>
+    <td align="center">3. BIP39 英文词表</td>
+  </tr>
+</table>
+
 ## 文件说明
 
 ```
@@ -13,6 +30,9 @@
 ├── LICENSE
 ├── README.md
 ├── README.zh-CN.md
+├── assets/            # README preview images
+│   ├── en-1-sheet.png  en-2-word24.png  en-3-wordlist.png
+│   └── zh-1-sheet.png  zh-2-word24.png  zh-3-wordlist.png
 ├── sheet/
 │   ├── BIP39-Coin-Flip-Sheet-EN.pdf
 │   └── BIP39-Coin-Flip-Sheet-ZH.pdf

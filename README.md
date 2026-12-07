@@ -1,10 +1,27 @@
-# BIP39 Proof of Flip
+# BIP39 Proof-of-Flip
 
 English | [中文](README.zh-CN.md)
 
 A printable A4 worksheet for generating a 24-word [BIP39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) mnemonic from your own coin flips, so you don't have to trust any device's random number generator.
 
 Everything is done with pen and paper except the 8 checksum bits of word 24. A hardware wallet or an offline computer has to calculate those, and the sheet explains how.
+
+## Preview
+
+Click a page to open the PDF.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-EN.pdf"><img src="assets/en-1-sheet.png" width="260" alt="1. Coin flip sheet"></a></td>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-EN.pdf"><img src="assets/en-2-word24.png" width="260" alt="2. Computing word 24"></a></td>
+    <td align="center" width="33%"><a href="sheet/BIP39-Coin-Flip-Sheet-EN.pdf"><img src="assets/en-3-wordlist.png" width="260" alt="3. BIP39 English wordlist"></a></td>
+  </tr>
+  <tr>
+    <td align="center">1. Coin flip sheet</td>
+    <td align="center">2. Computing word 24</td>
+    <td align="center">3. BIP39 English wordlist</td>
+  </tr>
+</table>
 
 ## Contents
 
@@ -13,6 +30,9 @@ Everything is done with pen and paper except the 8 checksum bits of word 24. A h
 ├── LICENSE
 ├── README.md
 ├── README.zh-CN.md
+├── assets/            # README preview images
+│   ├── en-1-sheet.png  en-2-word24.png  en-3-wordlist.png
+│   └── zh-1-sheet.png  zh-2-word24.png  zh-3-wordlist.png
 ├── sheet/
 │   ├── BIP39-Coin-Flip-Sheet-EN.pdf
 │   └── BIP39-Coin-Flip-Sheet-ZH.pdf
