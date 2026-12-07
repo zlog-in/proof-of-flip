@@ -1,4 +1,4 @@
-# BIP39 Coin Flip Sheet（BIP39 掷硬币记录表）
+# BIP39 掷硬币证明
 
 [English](README.md) | 中文
 

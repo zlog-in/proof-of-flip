@@ -1,4 +1,4 @@
-# BIP39 Coin Flip Sheet
+# BIP39 Proof of Flip
 
 English | [中文](README.zh-CN.md)
 
